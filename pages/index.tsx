@@ -30,7 +30,11 @@ export default function Home() {
         setCategoriesCurrentIndex, setFoldersLoading)
 
   }, [categoriesLoading]);
-  !fetchDone && setFetchDone(true)
+
+  if (!fetchDone) {
+    setFetchDone(true)
+  }
+  
   return (
     fetchDone && 
     <div>
