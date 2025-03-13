@@ -30,6 +30,7 @@ async function getCategories(setCategories: Function, setCategoriesLoading: Func
       )
     
     ); 
+    console.log("data.folders:", data.folders)
       for (let folder in data.folders) {
         fetchFolders(data.folders[folder].id, setFolders, setImages)
       }

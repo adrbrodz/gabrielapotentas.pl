@@ -4,7 +4,6 @@ import { animated } from '@react-spring/web'
 const SubcategoryTitle = ({fadeProps, folders, category, 
     categoriesCurrentIndex}: any) => {
 
-        console.log(category, folders)
     return(
         //@ts-ignore
         <animated.div 
