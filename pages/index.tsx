@@ -48,6 +48,7 @@ export default function Home() {
       />
       {
         folders && folders.length > 0 && images && images.length > 0 && !categoriesLoading &&
+       splashImageLoaded  &&
         <Categories
         categories={categories}
         folders={folders}

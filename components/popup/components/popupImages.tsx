@@ -6,7 +6,7 @@ const PopupImages = ({images, selectedFolder}: any) => {
         <div className="rounded w-full">
         {
             getPopupImages(images, selectedFolder)
-                .filter((image: any) => image.mimeType == "image/jpeg")
+                .filter((image: any) => image.mimeType.includes("image"))
                 .map((image: any, index: number) =>
                     <Image
                         className="min-w-[20rem]"
