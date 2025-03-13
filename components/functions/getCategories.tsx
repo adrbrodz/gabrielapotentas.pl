@@ -1,7 +1,7 @@
 import fetchFolders from "./fetchFolders";
 
 async function getCategories(setCategories: Function, setCategoriesLoading: Function, setFolders: Function, setImages: Function,
-   setCategoriesCurrentIndex: Function
+   setCategoriesCurrentIndex: Function, setFoldersLoading: Function
 ) {
     try {
       const folderId = '1u-VcJ1tGpmNugKPYO5jqpdzNZik_Qe70'; // Your category folder ID
@@ -37,7 +37,7 @@ async function getCategories(setCategories: Function, setCategoriesLoading: Func
       for (let folder in data.folders) {
         fetchFolders(data.folders[folder].id, setFolders, setImages)
       }
-     
+     setFoldersLoading(false)
     // Set folders from the API response
       setCategoriesLoading(false);
       const categoriesIndex: any = {}

@@ -16,6 +16,7 @@ export default function Home() {
   const [categoriesLoading, setCategoriesLoading] = useState<boolean>(true);
   const [images, setImages] = useState<any>([]);
   const [folders, setFolders] = useState<any>([]);
+  const [foldersLoading, setFoldersLoading] = useState<boolean>(true);
   const [categoriesCurrentIndex, setCategoriesCurrentIndex] = useState<any>();
   const [showPopup, setShowPopup] = useState<boolean>(false);
   const [selectedFolder, setSelectedFolder] = useState<string>("");
@@ -25,9 +26,9 @@ export default function Home() {
     (setCarouselImages, setCarouselLoading, setRandomCarouselImageIndex);
     getCategories
       (setCategories, setCategoriesLoading, setFolders, setImages,
-        setCategoriesCurrentIndex)
+        setCategoriesCurrentIndex, setFoldersLoading)
 
-  }, []);
+  }, [categoriesLoading]);
 
   return (
     <div>
@@ -47,17 +48,21 @@ export default function Home() {
         showPopup={showPopup}
         setShowPopup={setShowPopup}
       />
-
-      <Categories
-        categories={categories}
-        folders={folders}
-        categoriesCurrentIndex={categoriesCurrentIndex}
-        images={images}
-        setCategoriesCurrentIndex={setCategoriesCurrentIndex}
-        setSplashImageLoaded={setSplashImageLoaded}
-        setShowPopup={setShowPopup}
-        setSelectedFolder={setSelectedFolder}
-      />
+      {
+        !foldersLoading
+        &&
+          <Categories
+          categories={categories}
+          folders={folders}
+          categoriesCurrentIndex={categoriesCurrentIndex}
+          images={images}
+          setCategoriesCurrentIndex={setCategoriesCurrentIndex}
+          setSplashImageLoaded={setSplashImageLoaded}
+          setShowPopup={setShowPopup}
+          setSelectedFolder={setSelectedFolder}
+        />
+      }
+     
 
       <div id="kontakt-main">
         <PopupContact />
