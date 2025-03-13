@@ -4,7 +4,6 @@ import CategoryBackground from './categoryBackground';
 import CategoryHeader from './categoryHeader';
 import Thumbnail from './thumbnail';
 import Subcategory from './subcategory';
-import SubcategoryDescription from './subcategoryDescription';
 
 const montserrat = Montserrat({ subsets: ['latin'] })
 
