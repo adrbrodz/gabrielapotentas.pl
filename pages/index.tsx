@@ -46,7 +46,9 @@ export default function Home() {
         showPopup={showPopup}
         setShowPopup={setShowPopup}
       />
-      <Categories
+      {
+        folders && folders.length > 0 && images && !categoriesLoading &&
+        <Categories
         categories={categories}
         folders={folders}
         categoriesCurrentIndex={categoriesCurrentIndex}
@@ -56,6 +58,8 @@ export default function Home() {
         setShowPopup={setShowPopup}
         setSelectedFolder={setSelectedFolder}
       />
+      }
+    
       <div id="kontakt-main">
         <PopupContact/>
       </div>
