@@ -3,7 +3,7 @@ import { google } from 'googleapis';
 export default async function handler(req, res) {
   if (req.method === 'GET') {
     const folderId = req.query.folderId;
-    const API_KEY = process.env.GOOGLE_API_KEY;
+    const API_KEY = "AIzaSyAQTYd0NktPgvMw20UgbSDxhqbcKeiGmug";
 
     const drive = google.drive({ version: 'v3', auth: API_KEY });
 

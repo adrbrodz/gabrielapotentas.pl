@@ -10,7 +10,7 @@ export default async function handler(req, res) {
   }
 
   try {
-    const apiKey = process.env.GOOGLE_API_KEY; // Klucz API z pliku .env.local
+    const apiKey = "AIzaSyAQTYd0NktPgvMw20UgbSDxhqbcKeiGmug"; // Klucz API z pliku .env.local
     const drive = google.drive({ version: 'v3', auth: apiKey }); // Inicjalizujemy Google Drive API
 
     // Wykonujemy zapytanie, aby pobrać foldery z określonego folderu
