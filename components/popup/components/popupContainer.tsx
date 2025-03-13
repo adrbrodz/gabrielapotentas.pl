@@ -9,10 +9,12 @@ const PopupContainer = ({ setShowPopup, selectedFolder, images }: any) => {
         <div className="popup-container">
             <CloseButton setShowPopup={setShowPopup} />
             <PopupHeader selectedFolder={selectedFolder} />
-            <PopupDescription 
-                images={images}
-                selectedFolder={selectedFolder}
-            />
+            {
+               // <PopupDescription 
+               // images={images}
+                //selectedFolder={selectedFolder}
+            ///>
+}
             <PopupImages
                 images={images}
                 selectedFolder={selectedFolder}

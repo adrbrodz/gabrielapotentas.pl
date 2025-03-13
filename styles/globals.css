@@ -27,7 +27,7 @@ body {
 }
 
 .category-content {
-  @apply flex-row mx-auto h-[50rem] w-[40rem] relative
+  @apply flex-row mx-auto h-[56.5rem] w-[40rem] relative
 }
 
 .category-header {
@@ -47,7 +47,7 @@ body {
 
 .subcategory {
   @apply text-white sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl
-  font-bold uppercase mt-8 text-center relative drop-shadow-lg
+  font-bold uppercase mt-11 text-center relative drop-shadow-lg
 }
 
 .subcategory-description {

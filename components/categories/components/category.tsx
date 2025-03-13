@@ -44,14 +44,17 @@ const Category = ({ index, category, folders, categoriesCurrentIndex,
                     setCategoriesCurrentIndex={setCategoriesCurrentIndex}
                     setShowPopup={setShowPopup}
                 />
-                <SubcategoryDescription
-                    montserrat={montserrat}
-                    folders={folders}
-                    category={category}
-                    images={images}
-                    categoriesCurrentIndex={categoriesCurrentIndex}
-                    fadeProps={fadeProps}
-                />
+                {
+                    //<SubcategoryDescription
+                    //montserrat={montserrat}
+                    //folders={folders}
+                    //category={category}
+                    //images={images}
+                    //categoriesCurrentIndex={categoriesCurrentIndex}
+                    //fadeProps={fadeProps}
+               // />
+                }
+                
             </div>
         </div>
     )

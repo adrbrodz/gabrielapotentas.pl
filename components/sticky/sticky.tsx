@@ -13,7 +13,7 @@ const Sticky = ({ categories, images, selectedFolder, showPopup, setShowPopup
         images={images}
       />
       {
-        //<StickyHeader categories={categories}/>
+        <StickyHeader categories={categories}/>
       }
     </div>
   )

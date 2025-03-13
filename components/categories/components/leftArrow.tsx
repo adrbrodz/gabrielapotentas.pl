@@ -13,7 +13,7 @@ const LeftArrow = ({category, categoriesCurrentIndex, fadeApi,
                 height={30}
                 width={30}
                 className="absolute left-14 rotate-180 cursor-pointer 
-                transition-transform duration-300 hover:scale-120 mt-[0.5rem]"
+                transition-transform duration-300 hover:scale-120 mt-[-2.5rem]"
                 alt="right-arrow"
                 onClick={()=>
                   {

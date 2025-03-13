@@ -14,7 +14,7 @@ const RightArrow = ({category, folders, categoriesCurrentIndex, fadeApi,
           src="/icons/right-arrow.svg"
           height={30}
           width={30}
-          className="absolute right-14 mt-[0.5rem] cursor-pointer 
+          className="absolute right-14 mt-[-2.5rem] cursor-pointer 
           transition-transform duration-300 hover:scale-120"
           alt="right-arrow"
           onClick={()=>
