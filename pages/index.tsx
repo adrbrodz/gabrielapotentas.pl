@@ -20,6 +20,7 @@ export default function Home() {
   const [categoriesCurrentIndex, setCategoriesCurrentIndex] = useState<any>();
   const [showPopup, setShowPopup] = useState<boolean>(false);
   const [selectedFolder, setSelectedFolder] = useState<string>("");
+  const [fetchDone, setFetchDone] = useState<boolean>(false)
 
   useEffect(() => {
     fetchCarouselImages
@@ -27,10 +28,11 @@ export default function Home() {
     getCategories
       (setCategories, setCategoriesLoading, setFolders, setImages,
         setCategoriesCurrentIndex, setFoldersLoading)
-
+        setFetchDone(true)
   }, [categoriesLoading]);
 
   return (
+    fetchDone &&
     <div>
       <Splash
         categories={categories}
