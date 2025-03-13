@@ -2,6 +2,7 @@ import fetchImages from "./fetchImages";
 
 async function fetchFolders(categoryId: string, setFolders: Function, setImages: Function) {
     try {
+      console.log(categoryId)
       const res = await fetch(`/api/getFolders?folderId=${categoryId}`);
       const data = await res.json();
   

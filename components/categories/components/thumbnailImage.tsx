@@ -8,6 +8,7 @@ const ThumbnailImage = ({category, folders, categoriesCurrentIndex, images,
         folders.filter((folder: any) => 
             folder.parentFolderId == category.id)
         [categoriesCurrentIndex[category.id]]
+
     return(
         <Image
             key={category.id}

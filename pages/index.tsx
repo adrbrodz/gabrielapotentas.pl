@@ -21,13 +21,13 @@ export default function Home() {
   const [selectedFolder, setSelectedFolder] = useState<string>("");
 
   useEffect(() => {
-    fetchCarouselImages
-      (setCarouselImages, setCarouselLoading, setRandomCarouselImageIndex);
     getCategories
       (setCategories, setCategoriesLoading, setFolders, setImages, 
         setCategoriesCurrentIndex)
+    fetchCarouselImages
+      (setCarouselImages, setCarouselLoading, setRandomCarouselImageIndex);
   }, []);
-  console.log(folders, images)
+  
   return (
     <div>
       <Splash 
