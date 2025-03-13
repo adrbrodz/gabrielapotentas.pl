@@ -5,6 +5,7 @@ import SubcategoryTitle from "./subcategoryTitle";
 const Subcategory = ({montserrat, fadeProps, folders, category,
     categoriesCurrentIndex, fadeApi, setCategoriesCurrentIndex
 }: any) => {
+
     return(
         <div className={`${montserrat.className} subcategory`}>
             <SubcategoryTitle

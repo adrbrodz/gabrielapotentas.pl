@@ -9,7 +9,7 @@ import PopupContact from "@/components/popup/components/popupContact";
 export default function Home() {
   const [carouselImages, setCarouselImages] = useState<any>([]);
   const [carouselLoading, setCarouselLoading] = useState<boolean>(true);
-  const [randomCarouselImageIndex, 
+  const [randomCarouselImageIndex,
     setRandomCarouselImageIndex] = useState<any>(null);
   const [splashImageLoaded, setSplashImageLoaded] = useState<boolean>(false);
   const [categories, setCategories] = useState<any>([]);
@@ -21,16 +21,17 @@ export default function Home() {
   const [selectedFolder, setSelectedFolder] = useState<string>("");
 
   useEffect(() => {
-    getCategories
-      (setCategories, setCategoriesLoading, setFolders, setImages, 
-        setCategoriesCurrentIndex)
     fetchCarouselImages
-      (setCarouselImages, setCarouselLoading, setRandomCarouselImageIndex);
+    (setCarouselImages, setCarouselLoading, setRandomCarouselImageIndex);
+    getCategories
+      (setCategories, setCategoriesLoading, setFolders, setImages,
+        setCategoriesCurrentIndex)
+
   }, []);
-  
+
   return (
     <div>
-      <Splash 
+      <Splash
         categories={categories}
         categoriesLoading={categoriesLoading}
         carouselLoading={carouselLoading}
@@ -39,17 +40,15 @@ export default function Home() {
         randomCarouselImageIndex={randomCarouselImageIndex}
         setSplashImageLoaded={setSplashImageLoaded}
       />
-      <Sticky 
+      <Sticky
         categories={categories}
         images={images}
         selectedFolder={selectedFolder}
         showPopup={showPopup}
         setShowPopup={setShowPopup}
       />
-      {
-        folders && folders.length > 0 && images && images.length > 0 && !categoriesLoading &&
-       splashImageLoaded  &&
-        <Categories
+
+      <Categories
         categories={categories}
         folders={folders}
         categoriesCurrentIndex={categoriesCurrentIndex}
@@ -59,10 +58,9 @@ export default function Home() {
         setShowPopup={setShowPopup}
         setSelectedFolder={setSelectedFolder}
       />
-      }
-    
+
       <div id="kontakt-main">
-        <PopupContact/>
+        <PopupContact />
       </div>
     </div>
   );

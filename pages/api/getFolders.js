@@ -16,7 +16,7 @@ export default async function handler(req, res) {
 
     // Wykonujemy zapytanie, aby pobrać foldery z określonego folderu
     const response = await drive.files.list({
-      q: `'${folderId}' in parents and mimeType = 'application/vnd.google-apps.folder' and trashed = false`,
+      q: `'${folderId}' in parents and mimeType = 'application/vnd.google-apps.folder'`,
 
       fields: 'files(id, name)', // Zwracamy ID i nazwę folderów
     });

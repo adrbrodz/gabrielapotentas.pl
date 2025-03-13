@@ -3,7 +3,7 @@ import Category from "./components/category";
 const Categories = ({categories, folders, categoriesCurrentIndex, images,
     setCategoriesCurrentIndex, setSplashImageLoaded, setShowPopup,
     setSelectedFolder}: any) => {
-  
+
     return(
         <div className="categories">
             {
