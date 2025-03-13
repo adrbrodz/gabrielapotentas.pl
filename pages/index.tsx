@@ -18,7 +18,7 @@ export default function Home() {
   const [folders, setFolders] = useState<any>([]);
   const [categoriesCurrentIndex, setCategoriesCurrentIndex] = useState<any>();
   const [showPopup, setShowPopup] = useState<boolean>(false);
-  const [selectedFolder, setSelectedFolder] = useState<string>("1XYVDfneK6wHay0V_FwWQ6-lEFfaM0PpS");
+  const [selectedFolder, setSelectedFolder] = useState<string>("");
 
   useEffect(() => {
     fetchCarouselImages
