@@ -28,11 +28,9 @@ export default function Home() {
     getCategories
       (setCategories, setCategoriesLoading, setFolders, setImages,
         setCategoriesCurrentIndex, setFoldersLoading)
-        setFetchDone(true)
   }, [categoriesLoading]);
 
   return (
-    fetchDone &&
     <div>
       <Splash
         categories={categories}
