@@ -1,6 +1,6 @@
 async function fetchCarouselImages(setCarouselImages: Function, setCarouselLoading: Function, setRandomCarouselImageIndex: Function) {
     try {
-      const response = await fetch(`/api/getImages?folderId=1JYyz1W0OQ72rsVIJhuynNnv0vebo-Kc0`);
+      const response = await fetch(`/api/getImages?folderId=1AvkbWFLPDep0yeq8rJjXQFtbhT1aU2If`);
       const data = await response.json();
 
       if (data.files && Array.isArray(data.files)) {
