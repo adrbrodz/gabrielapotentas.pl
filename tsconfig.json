@@ -17,6 +17,6 @@
       "@/*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", "pages/api/images.js", "pages/api/shareImages.js", "pages/api/getImages.js", "pages/api/getFolders.js"],
   "exclude": ["node_modules"]
 }

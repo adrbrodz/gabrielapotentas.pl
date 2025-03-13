@@ -1,0 +1,16 @@
+
+const Logo = ({categoriesLoading}: any) => {
+    return(
+        <div 
+        onClick={() => window.location.reload()}
+        style={{ fontFamily: '"Varcon", sans-serif' }}
+        className={`text-white absolute right-0 text-right pr-14 mt-36 
+                    text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl cursor-pointer 
+                    opacity-0 drop-shadow-xl transition-opacity duration-2500 delay-1000 ease-in-out ${!categoriesLoading ? "opacity-100" : ""}`}>
+            <span className="transition-all duration-500 
+  hover:text-5xl sm:hover:text-6xl md:hover:text-7xl lg:hover:text-8xl xl:hover:text-9xl">GABRIELA <span className="text-yellow-400"><br/>POTENTAS</span></span>
+        </div>
+    )
+}
+
+export default Logo;

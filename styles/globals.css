@@ -1,24 +1,68 @@
 @import "tailwindcss";
 
-@theme {
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@font-face {
+  font-family: 'Varcon';
+  src: url('/fonts/varcon.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.splash {
+  @apply w-screen h-screen bg-black flex
+}
+
+.sticky-header {
+  @apply w-full top-0 h-full z-20 flex-row 
+  bg-black sticky
+}
+
+.categories {
+  @apply h-full bg-[#D4D9DB] object-cover flex-row px-20
+}
+
+.category-content {
+  @apply flex-row mx-auto h-[50rem] w-[40rem] relative
+}
+
+.category-header {
+  @apply text-white text-2xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl
+  font-bold uppercase text-center py-10 drop-shadow-lg bg-clip-text
+}
+
+.thumbnail-div {
+  @apply flex
+  border-white border-5 relative  drop-shadow-lg transition-transform 
+  duration-300 hover:scale-105
+}
+
+.thumbnail-image {
+  @apply w-full h-full object-cover cursor-pointer
+}
+
+.subcategory {
+  @apply text-white sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl
+  font-bold uppercase mt-8 text-center relative drop-shadow-lg
+}
+
+.subcategory-description {
+  @apply text-white text-lg
+  mt-4 text-center relative drop-shadow-lg w-[23rem] mx-auto
+}
+
+.popup-background {
+  @apply bg-black absolute opacity-90 z-30 w-full h-screen
+}
+
+.popup-content {
+  @apply w-full h-screen absolute z-30 flex overflow-scroll px-90 z-40 py-5
+}
+
+.popup-container {
+  @apply flex-row w-full mt-10 h-max pb-14
 }
