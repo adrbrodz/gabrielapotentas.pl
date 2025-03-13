@@ -47,7 +47,7 @@ export default function Home() {
         setShowPopup={setShowPopup}
       />
       {
-        folders && folders.length > 0 && images && !categoriesLoading &&
+        folders && folders.length > 0 && images && images.length > 0 && !categoriesLoading &&
         <Categories
         categories={categories}
         folders={folders}
