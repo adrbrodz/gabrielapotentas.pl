@@ -33,6 +33,7 @@ async function getCategories(setCategories: Function, setCategoriesLoading: Func
       for (let folder in data.folders) {
         fetchFolders(data.folders[folder].id, setFolders, setImages)
       }
+     
     // Set folders from the API response
       setCategoriesLoading(false);
       const categoriesIndex: any = {}

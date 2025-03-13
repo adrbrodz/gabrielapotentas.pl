@@ -27,7 +27,7 @@ export default function Home() {
       (setCategories, setCategoriesLoading, setFolders, setImages, 
         setCategoriesCurrentIndex)
   }, []);
-
+  console.log(folders, images)
   return (
     <div>
       <Splash 
