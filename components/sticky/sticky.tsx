@@ -1,8 +1,9 @@
+import { setServers } from "dns";
 import Popup from "../popup/popup";
 import StickyHeader from "./stickyHeader";
 
-const Sticky = ({ categories, images, selectedFolder, showPopup, setShowPopup
-}: any) => {
+const Sticky = ({ categories, images, selectedFolder, showPopup, setShowPopup,
+setSelectedFolder}: any) => {
 
   return (
     <div className="sticky-header">
@@ -11,6 +12,7 @@ const Sticky = ({ categories, images, selectedFolder, showPopup, setShowPopup
         setShowPopup={setShowPopup}
         selectedFolder={selectedFolder}
         images={images}
+        setSelectedFolder={setSelectedFolder}
       />
       {
         <StickyHeader categories={categories}/>

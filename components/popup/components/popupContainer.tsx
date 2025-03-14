@@ -4,10 +4,15 @@ import PopupDescription from "./popupDescription";
 import PopupHeader from "./popupHeader";
 import PopupImages from "./popupImages";
 
-const PopupContainer = ({ setShowPopup, selectedFolder, images }: any) => {
+const PopupContainer = ({ setShowPopup, selectedFolder, images, setSelectedFolder }: any) => {
     return(
         <div className="popup-container">
-            <CloseButton setShowPopup={setShowPopup} />
+            <div className="fixed top-16 z-50 right-85">
+                <CloseButton 
+                    setShowPopup={setShowPopup}
+                    setSelectedFolder={setSelectedFolder}
+                />
+            </div>
             <PopupHeader selectedFolder={selectedFolder} />
             {
                // <PopupDescription 

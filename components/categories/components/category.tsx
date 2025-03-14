@@ -9,7 +9,7 @@ const montserrat = Montserrat({ subsets: ['latin'] })
 
 const Category = ({ index, category, folders, categoriesCurrentIndex,
     images, setCategoriesCurrentIndex, setSplashImageLoaded, setShowPopup,
-    setSelectedFolder}: any) => {
+    setSelectedFolder, splashImageLoaded}: any) => {
 
     const [fadeProps, fadeApi] = useSpring<any>(() => (
         { opacity: 1, config: { tension: 200, friction: 20 } } ));
@@ -23,7 +23,8 @@ const Category = ({ index, category, folders, categoriesCurrentIndex,
                     montserrat={montserrat}
                     category={category}
                 />
-                <Thumbnail 
+                <Thumbnail
+                splashImageLoaded={splashImageLoaded}
                     fadeProps={fadeProps} 
                     category={category} 
                     folders={folders} 

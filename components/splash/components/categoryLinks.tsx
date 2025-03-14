@@ -11,15 +11,20 @@ const CategoryLinks = ({categories, categoriesLoading}: any) => {
           categories.map((category: any, index: number) =>
           <div 
           onClick={() => {
-            document.getElementById(category.id)?.scrollIntoView({ behavior: "smooth" });
+            const element = document.getElementById(category.id);
+            if (element) {
+              element.scrollIntoView({ behavior: "smooth", block: "start" });
+              // Adjust the scroll position to move it a bit higher
+              window.scrollBy(0, -90);  // Adjust this value as needed
+            }
           }}
           className={`flex-grow text-center uppercase font-light ${index == 0 ? 'text-left' : index == categories.length-1 ? 'text-right' : ''}`} key={index}>
-<span className="
-  cursor-pointer drop-shadow-xl transition-all duration-500 
-  hover:text-xl sm:hover:text-2xl md:hover:text-3xl lg:hover:text-4xl xl:hover:text-5xl
-">
-  {replacePolishSigns(category)}
-</span>
+            <span className="
+              cursor-pointer drop-shadow-xl transition-all duration-500 
+              hover:text-xl sm:hover:text-2xl md:hover:text-3xl lg:hover:text-4xl xl:hover:text-5xl
+            ">
+              {replacePolishSigns(category)}
+            </span>
           </div>
           )
         }

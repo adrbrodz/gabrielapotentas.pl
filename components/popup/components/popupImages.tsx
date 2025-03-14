@@ -3,7 +3,7 @@ import getPopupImages from "@/components/functions/getPopupImages"
 
 const PopupImages = ({images, selectedFolder}: any) => {
     return(
-        <div className="rounded w-full">
+        <div className="rounded w-full bg-black">
         {
             getPopupImages(images, selectedFolder)
                 .filter((image: any) => image.mimeType.includes("image"))

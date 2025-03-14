@@ -2,7 +2,7 @@ import Category from "./components/category";
 
 const Categories = ({categories, folders, categoriesCurrentIndex, images,
     setCategoriesCurrentIndex, setSplashImageLoaded, setShowPopup,
-    setSelectedFolder}: any) => {
+    setSelectedFolder, splashImageLoaded}: any) => {
 
     return(
         <div className="categories">
@@ -10,6 +10,7 @@ const Categories = ({categories, folders, categoriesCurrentIndex, images,
                 categories
                     .map((category: any, index: number)=>
                     <Category
+                    splashImageLoaded={splashImageLoaded}
                         key={index}
                         index={index}
                         category={category} 

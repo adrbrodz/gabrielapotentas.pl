@@ -1,17 +1,32 @@
-import PopupBackground from "./components/popupBackground"
-import PopupContent from "./components/popupContent"
+import { useEffect } from "react";
+import PopupBackground from "./components/popupBackground";
+import PopupContent from "./components/popupContent";
 
-const Popup = ({showPopup, setShowPopup, selectedFolder, images}: any) => {
-    return(
-        <div style={{ visibility: !showPopup ? "hidden" : undefined }}>
-        <PopupBackground/>
-        <PopupContent
-          setShowPopup={setShowPopup}
-          selectedFolder={selectedFolder}
-          images={images}
-        />
-      </div>
-    )
-}
+const Popup = ({ showPopup, setShowPopup, selectedFolder, images, setSelectedFolder }: any) => {
+    
+    useEffect(() => {
+        if (showPopup) {
+            document.body.style.overflow = "hidden";  // Disable scrolling
+        } else {
+            document.body.style.overflow = ""; // Restore scrolling
+        }
+        
+        return () => {
+            document.body.style.overflow = ""; // Cleanup when unmounting
+        };
+    }, [showPopup]);
+
+    return (
+        <div style={{ visibility: !showPopup ? "hidden" : "visible" }}>
+            <PopupBackground />
+            <PopupContent
+                setShowPopup={setShowPopup}
+                selectedFolder={selectedFolder}
+                images={images}
+                setSelectedFolder={setSelectedFolder}
+            />
+        </div>
+    );
+};
 
 export default Popup;
