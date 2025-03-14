@@ -20,6 +20,7 @@ const Popup = ({ showPopup, setShowPopup, selectedFolder, images, setSelectedFol
         <div style={{ visibility: !showPopup ? "hidden" : "visible" }}>
             <PopupBackground />
             <PopupContent
+            showPopup={showPopup}
                 setShowPopup={setShowPopup}
                 selectedFolder={selectedFolder}
                 images={images}

@@ -1,11 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const PopupContact = () => {
+const PopupContact = ({main, showPopup}: any) => {
     return(
         <div id="kontakt" className="flex-row bg-black p-18 w-full min-w-[20rem]">
-                    <div className="min-h-[9rem] min-w-[9rem] h-[9rem] w-[9rem] hover:h-[10rem] mx-auto 
-              cursor-pointer hover:w-[10rem] ease-in-out transition-transform duration-400">
+                    <div className={`min-h-[9rem] min-w-[9rem] h-[9rem] w-[9rem] hover:w-[10rem] hover:h-[10rem] mx-auto ease-in-out ${showPopup ? "transition-all" : "transition-none"}
+                 duration-400 cursor-pointer`}>
                         <Image
                             height={1000}
                             width={1000}

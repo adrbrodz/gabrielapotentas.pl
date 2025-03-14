@@ -4,7 +4,7 @@ import Sticky from "@/components/sticky/sticky";
 import Categories from "@/components/categories/categories";
 import fetchCarouselImages from "@/components/functions/fetchCarouselImages";
 import getCategories from "@/components/functions/getCategories";
-import PopupContact from "@/components/popup/components/popupContact";
+import ContactMain from "@/components/categories/components/contactMain";
 
 export default function Home() {
   const [carouselImages, setCarouselImages] = useState<any>([]);
@@ -64,11 +64,7 @@ export default function Home() {
           setSelectedFolder={setSelectedFolder}
         />
       }
-     
-
-      <div id="kontakt-main">
-        <PopupContact />
-      </div>
+      <ContactMain showPopup={showPopup}/>
     </div>
   );
 }
