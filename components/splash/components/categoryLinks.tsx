@@ -15,7 +15,11 @@ const CategoryLinks = ({categories, categoriesLoading}: any) => {
             if (element) {
               element.scrollIntoView({ behavior: "smooth", block: "start" });
               // Adjust the scroll position to move it a bit higher
-              window.scrollBy(0, -90);  // Adjust this value as needed
+              
+              setTimeout(() => {
+                window.scrollBy(0, -90);  // Adjust this
+              }, 100); // Delay to allow images to load
+  
             }
           }}
           className={`flex-grow text-center uppercase font-light ${index == 0 ? 'text-left' : index == categories.length-1 ? 'text-right' : ''}`} key={index}>

@@ -5,7 +5,7 @@ const StickyHeader = ({categories}: any) => {
         <div>
         <div
         style={{ fontFamily: '"Varcon", sans-serif' }}
-        className={`text-white flex p-10 px-14 text-md sm:text-md md:text-xl 
+        className={`text-white flex p-10 px-14 text-md sm:text-md md:text-xl scroll-margin-top
             lg:text-2xl xl:text-3xl`}>
         {
           categories.map((category: any, index: number) =>
@@ -15,7 +15,11 @@ const StickyHeader = ({categories}: any) => {
             if (element) {
               element.scrollIntoView({ behavior: "smooth", block: "start" });
               // Adjust the scroll position to move it a bit higher
-              window.scrollBy(0, -90);  // Adjust this value as needed
+              
+              setTimeout(() => {
+                window.scrollBy(0, -90);  // Adjust this
+              }, 100); // Delay to allow images to load
+  
             }
           }}
           className={`flex-grow text-center uppercase font-light 
