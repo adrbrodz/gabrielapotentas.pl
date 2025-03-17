@@ -41,6 +41,12 @@ const ThumbnailImage = ({ category, folders, categoriesCurrentIndex, images,
                 onClick={() => {
                     setShowPopup(true);
                     setSelectedFolder(currentFolderId);
+                    const element = document.getElementById(category.id);
+                    if (element) {
+                      element.scrollIntoView({ behavior: "smooth", block: "start" });
+                      // Adjust the scroll position to move it a bit higher
+          
+                    }
                 }}
             />
         </div>
