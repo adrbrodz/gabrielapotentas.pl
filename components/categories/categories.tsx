@@ -5,7 +5,7 @@ const Categories = ({categories, folders, categoriesCurrentIndex, images,
     setSelectedFolder, splashImageLoaded}: any) => {
 
     return(
-        <div className="categories">
+        <div className="categories py-5 sm:py-10 md:py-10 lg:py-10 xl:py-10 2xl:py-10">
             {
                 categories
                     .map((category: any, index: number)=>

@@ -14,7 +14,7 @@ body {
 }
 
 .splash {
-  @apply w-screen h-screen bg-black flex
+  @apply w-screen h-screen bg-black flex 
 }
 
 .sticky-header {
@@ -23,16 +23,20 @@ body {
 }
 
 .categories {
-  @apply h-full bg-[#D4D9DB] object-cover flex-row px-20
+  @apply h-full bg-[#D4D9DB] object-cover flex-row
 }
 
 .category-content {
-  @apply flex-row mx-auto h-[56.5rem] w-[40rem] relative
+  @apply flex-row mx-auto h-[37.5rem] w-[20rem] 
+  xl:h-[56.5rem] sm:h-[56.5rem] lg:h-[56.5rem] md:h-[56.5rem] 2xl:h-[56.5rem]
+  xl:w-[40rem] sm:w-[40rem] lg:w-[40rem] md:w-[40rem] 2xl:w-[40rem] 
+  relative
 }
 
 .category-header {
   @apply text-white text-2xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl
-  font-bold uppercase text-center py-10 drop-shadow-lg bg-clip-text
+  font-bold uppercase text-center py-7 drop-shadow-lg bg-clip-text
+  sm:py-10 md:py-10 lg:py-10 xl:py-10
 }
 
 .thumbnail-div {
@@ -47,7 +51,8 @@ body {
 
 .subcategory {
   @apply text-white sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl
-  font-bold uppercase mt-11 text-center relative drop-shadow-lg
+  font-bold uppercase mt-8 text-lg text-center relative drop-shadow-lg
+  sm:mt-11 md:mt-11 lg:mt-11 xl:mt-11
 }
 
 .subcategory-description {
@@ -60,7 +65,9 @@ body {
 }
 
 .popup-content {
-  @apply w-full h-screen absolute z-30 flex overflow-scroll px-90 z-40 py-5
+  @apply w-full h-screen absolute flex overflow-scroll px-5
+  sm:px-90 md:px-90 lg:px-90 xl:px-90 2xl:px-90
+  z-40 py-5
 }
 
 .popup-container {

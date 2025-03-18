@@ -4,8 +4,10 @@ const CategoryLinks = ({categories, categoriesLoading}: any) => {
     return(
         <div 
         style={{ fontFamily: '"Varcon", sans-serif' }}
-        className={`text-white absolute p-14 z-1
-        text-md sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl flex w-full
+        className={`text-white absolute p-10 
+          sm:p-14 md:p-14 lg:p-14 xl:p-14 2xl:p-14 
+          z-1
+        text-xs sm:text-md md:text-2xl lg:text-3xl xl:text-4xl flex w-full
         opacity-0 transition-opacity duration-2500 delay-1000 ease-in-out ${!categoriesLoading ? "opacity-100" : ""}`}>
         {
           categories.map((category: any, index: number) =>

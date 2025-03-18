@@ -31,7 +31,7 @@ export default function Home() {
   }, []);
   
   return (
-    <div>
+    <div className="">
       <Splash
         categories={categories}
         categoriesLoading={categoriesLoading}

@@ -1,6 +1,10 @@
 const BottomLinks = ({categoriesLoading}: any) => {
     return(
-        <div className={`flex-row absolute bottom-0 right-0 text-right pr-14 pb-14 text-white space-y-4
+        <div className={`flex-row absolute bottom-0 right-0 text-right pr-10 pb-10
+            sm:pr-14 md:pr-14 lg:pr-14 xl:pr-14 2xl:pr-14
+            sm:pb-14 md:pb-14 lg:pb-14 xl:pb-14 2xl:pb-14 text-sm
+          text-white space-y-1
+          sm:space-y-4 md:space-y-4 lg:space-y-4 xl:space-y-4 2xl:space-y-4
             opacity-0 transition-opacity duration-2500 delay-1000 ease-in-out ${!categoriesLoading ? "opacity-100" : ""}`}>
 <div
 onClick={() => {

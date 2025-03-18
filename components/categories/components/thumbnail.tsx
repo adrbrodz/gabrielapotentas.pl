@@ -5,7 +5,11 @@ const Thumbnail = ({ fadeProps, category, folders, categoriesCurrentIndex,
     images, setSplashImageLoaded, setShowPopup, setSelectedFolder, splashImageLoaded}: any) => {
     return(
      
-        <div className="flex m-auto h-[40rem] w-[30rem] px-10">
+        <div className="flex h-[26rem]  m-auto 
+        sm:h-[40rem] md:h-[40rem] lg:h-[40rem] 2xl:h-[40rem] xl:h-[40rem] 
+        sm:w-[30rem] md:w-[30rem] lg:w-[30rem] 2xl:w-[30rem] xl:w-[30rem] 
+        
+        px-10">
             {
                 //@ts-ignore
                 <animated.div 

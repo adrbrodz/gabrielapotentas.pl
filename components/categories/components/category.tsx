@@ -15,7 +15,7 @@ const Category = ({ index, category, folders, categoriesCurrentIndex,
         { opacity: 1, config: { tension: 200, friction: 20 } } ));
     
     return(
-        <div className="flex p-10" id={category.id}>
+        <div className="flex px-10 py-5 sm:py-10 md:py-10 lg:py-10 xl:py-10 2xl:py-10" id={category.id}>
             <div className="category-content">
                 <CategoryBackground index={index} />
                 <CategoryHeader

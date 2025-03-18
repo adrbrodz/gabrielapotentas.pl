@@ -5,7 +5,8 @@ const StickyHeader = ({categories}: any) => {
         <div>
         <div
         style={{ fontFamily: '"Varcon", sans-serif' }}
-        className={`text-white flex p-10 px-14 text-md sm:text-md md:text-xl scroll-margin-top
+        className={`text-white flex p-10 px-10 text-xs sm:text-md md:text-xl scroll-margin-top
+            sm:px-14 md:px-14 lg:px-14 xl:px-14 2xl:px-14
             lg:text-2xl xl:text-3xl`}>
         {
           categories.map((category: any, index: number) =>
