@@ -15,13 +15,9 @@ const CategoryLinks = ({categories, categoriesLoading}: any) => {
           onClick={() => {
             const element = document.getElementById(category.id);
             if (element) {
-              element.scrollIntoView({ behavior: "smooth", block: "start" });
-              // Adjust the scroll position to move it a bit higher
-              
-              setTimeout(() => {
-                window.scrollBy(0, -90);  // Adjust this
-              }, 100); // Delay to allow images to load
-  
+              const yOffset = -90; // Adjust as needed
+              const y = element.getBoundingClientRect().top + window.scrollY + yOffset;
+              window.scrollTo({ top: y, behavior: "smooth" });
             }
           }}
           className={`flex-grow text-center uppercase font-light ${index == 0 ? 'text-left' : index == categories.length-1 ? 'text-right' : ''}`} key={index}>
