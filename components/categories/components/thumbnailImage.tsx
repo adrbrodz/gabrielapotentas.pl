@@ -14,7 +14,8 @@ const ThumbnailImage = ({ category, folders, categoriesCurrentIndex, images,
         [categoriesCurrentIndex[category.id]];
 
     return (
-        <div className="relative xl:min-w-[24rem] w-full h-full flex items-center justify-center bg-gray-300">
+        <div className="relative sm:min-w-[24rem] md:min-w-[24rem] lg:min-w-[24rem] 2xl:min-w-[24rem] 
+        xl:min-w-[24rem] w-full h-full flex items-center justify-center bg-gray-300">
             {/* Loading Spinner (Visible Until Image Loads) */}
             {!loaded && (
                 <div className="absolute inset-0 flex items-center justify-center bg-gray-300">
@@ -23,6 +24,7 @@ const ThumbnailImage = ({ category, folders, categoriesCurrentIndex, images,
             )}
 
             {/* Image (Fades in when loaded) */}
+
             <Image
                 key={category.id}
                 width={10000}

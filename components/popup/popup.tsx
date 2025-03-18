@@ -17,7 +17,8 @@ const Popup = ({ showPopup, setShowPopup, selectedFolder, images, setSelectedFol
     }, [showPopup]);
 
     return (
-        <div style={{ visibility: !showPopup ? "hidden" : "visible" }}>
+        <div style={{ visibility: !showPopup ? "hidden" : "visible" }} 
+        className="flex justify-center">
             <PopupBackground />
             <PopupContent
             showPopup={showPopup}

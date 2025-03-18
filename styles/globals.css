@@ -65,11 +65,10 @@ body {
 }
 
 .popup-content {
-  @apply w-full h-screen absolute flex overflow-scroll px-5
-  sm:px-90 md:px-90 lg:px-90 xl:px-90 2xl:px-90
+  @apply w-full h-screen absolute flex overflow-scroll px-5 justify-center
   z-40 py-5
 }
 
 .popup-container {
-  @apply flex-row w-full mt-10 h-max pb-14
+  @apply flex-row w-full mt-10 h-max pb-14 justify-center
 }
