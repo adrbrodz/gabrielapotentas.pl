@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const ContactMain = ({showPopup}: any) => {
     return(
-        <div id="kontakt-main" className="flex-row bg-black pt-18 pb-10 px-10 sm:px-40 md:px-50 lg:px-60 xl-px:70 2xl:px-100 w-full min-w-[20rem]">
+        <div id="kontakt-main" className="flex-row bg-black pt-18 pb-20 px-5 sm:px-20 md:px-30 lg:px-40 xl-px:70 2xl:px-80 w-full min-w-[20rem]">
                     <div className={`min-h-[9rem] min-w-[9rem] h-[9rem] w-[9rem] hover:w-[10rem] hover:h-[10rem] mx-auto ease-in-out ${!showPopup ? "transition-all" : "transition-none"}
                  duration-400 cursor-pointer`}>
                         <Image
@@ -69,10 +69,14 @@ const ContactMain = ({showPopup}: any) => {
                             height={100}
                             width={100}
                             alt={"quote"}
-                            className="absolute opacity-40 mt-[-0.05rem] ml-[-3rem] w-[2rem] h-[2rem]"
+                            className="absolute opacity-40 mt-[-0.05rem] ml-[-4rem] w-[2rem] h-[2rem]"
                         />
-                        <div className="flex mx-auto text-sm sm:text-base md:text-base lg:text-base xl:text-base 2xl:text-base">Cześć! Jestem fotografką z Poznania. Myślę, że uśmiech to portal do wnętrza człowieka i staram się stosować tą zasadę w swojej pracy z portretami.
-                            Lubię eksplorować w swojej pracy zarówno świat fantasy, jak i ten nasz codzienny poprzez fotografię uliczną.</div>
+                        <div className="flex mx-auto text-sm sm:text-base md:text-base lg:text-base xl:text-base 2xl:text-base">
+                        Jestem fotografką z Poznania i wierzę, że najważniejszy jest storytelling na zdjęciach, a w moich portretach staram się wydobyć naturalność oraz autentyczność. Eksploruję zarówno świat fantasy, jak i codzienność – od fotografii ulicznej po kreacyjne sesje inspirowane wyobraźnią. Zajmuję się także fotografią lifestyle, która oddaje prawdziwe chwile i pozwala opowiedzieć niepowtarzalne historie.
+<br/><br/>
+Skontaktuj się ze mną, a razem stworzymy coś pięknego!
+                            
+                            </div>
                     </div>
                 </div>
     )

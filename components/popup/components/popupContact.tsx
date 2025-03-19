@@ -67,16 +67,21 @@ const PopupContact = ({main, showPopup}: any) => {
                         <span className="mx-auto mt-5 uppercase font-semibold 
                     text-3xl text-center">Gabriela Potentas</span>
                     </div>
-                    <div className="text-white mt-5 text-center px-14">
+                    <div className="text-white mt-5 text-center">
                         <Image
                             src={"/images/quote2.svg"}
                             height={100}
                             width={100}
                             alt={"quote"}
-                            className="absolute opacity-40 mt-[-0.05rem] ml-[-3rem] w-[2rem] h-[2rem]"
+                            className="absolute opacity-40 mt-[-0.05rem] ml-[-1.8rem] w-[2rem] h-[2rem]"
                         />
-                        <div className="flex mx-auto">Cześć! Jestem fotografką z Poznania. Myślę, że uśmiech to portal do wnętrza człowieka i staram się stosować tą zasadę w swojej pracy z portretami.
-                            Lubię eksplorować w swojej pracy zarówno świat fantasy, jak i ten nasz codzienny poprzez fotografię uliczną.</div>
+                        <div className="flex mx-auto px-5">
+                            
+                        Jestem fotografką z Poznania i wierzę, że najważniejszy jest storytelling. Eksploruję zarówno świat fantasy, jak i codzienność – od fotografii ulicznej po sesje w studiu. Zajmuję się także fotografią lifestyle, która pozwala opowiedzieć niepowtarzalne historie.
+<br/><br/>
+Skontaktuj się ze mną, a razem stworzymy coś pięknego!
+                            
+                            </div>
                     </div>
                 </div>
     )
