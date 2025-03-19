@@ -71,14 +71,22 @@ const ContactMain = ({showPopup}: any) => {
                             alt={"quote"}
                             className="absolute opacity-40 mt-[-0.05rem] ml-[-4rem] w-[2rem] h-[2rem]"
                         />
+                        
                         <div className="flex mx-auto text-sm sm:text-base md:text-base lg:text-base xl:text-base 2xl:text-base">
                         Jestem fotografką z Poznania i wierzę, że najważniejszy jest storytelling na zdjęciach, a w moich portretach staram się wydobyć naturalność oraz autentyczność. Eksploruję zarówno świat fantasy, jak i codzienność – od fotografii ulicznej po kreacyjne sesje inspirowane wyobraźnią. Zajmuję się także fotografią lifestyle, która oddaje prawdziwe chwile i pozwala opowiedzieć niepowtarzalne historie.
 <br/><br/>
 Skontaktuj się ze mną, a razem stworzymy coś pięknego!
                             
                             </div>
+                            
                     </div>
-                    <span className="white">by Adrian Brodziński</span>
+                    <Link href={"https://adrbrodz.github.io"} target="_blank">
+                    <div className="text-white text-right text-xs font-extralight italic right-10 absolute mt-10">
+                        by: Adrian Brodziński (adrbrodz@gmail.com)
+                        </div>
+                    </Link>
+              
+              
                 </div>
     )
 }
