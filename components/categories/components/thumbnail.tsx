@@ -12,8 +12,7 @@ const Thumbnail = ({ fadeProps, category, folders, categoriesCurrentIndex,
         px-10">
             {
                 //@ts-ignore
-                <animated.div 
-                    style={{...fadeProps}} 
+                <div 
                     className="thumbnail-div"
                 >
                     <Image
@@ -39,7 +38,7 @@ const Thumbnail = ({ fadeProps, category, folders, categoriesCurrentIndex,
                         setShowPopup={setShowPopup}
                         setSelectedFolder={setSelectedFolder}
                     />
-                </animated.div>
+                </div>
             }
         </div>
     )
