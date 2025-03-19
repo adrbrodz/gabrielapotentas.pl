@@ -14,7 +14,7 @@ const CarouselImage = ({carouselLoading, splashImageLoaded, carouselImages, rand
               alt="bg-image"
               className={getCarouselImageClass(splashImageLoaded)}
               src={getCarouselImageSource(carouselImages, randomCarouselImageIndex)}
-              onLoad={() => setSplashImageLoaded(true)}
+        
             />
           )
     )

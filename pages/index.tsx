@@ -28,6 +28,7 @@ export default function Home() {
     getCategories
       (setCategories, setCategoriesLoading, setFolders, setImages,
         setCategoriesCurrentIndex, setFoldersLoading)
+        setTimeout(()=>setFetchFinished(true), 3000);
   }, []);
   
   return (
@@ -42,7 +43,7 @@ export default function Home() {
         setSplashImageLoaded={setSplashImageLoaded}
       />
       {
-        splashImageLoaded &&
+        fetchFinished &&
         <div>
 
               <Sticky

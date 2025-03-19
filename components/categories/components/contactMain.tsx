@@ -78,6 +78,7 @@ Skontaktuj się ze mną, a razem stworzymy coś pięknego!
                             
                             </div>
                     </div>
+                    <span className="white">by Adrian Brodziński</span>
                 </div>
     )
 }
