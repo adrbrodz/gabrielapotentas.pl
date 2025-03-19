@@ -1,3 +1,4 @@
+import BottomLinks from "./bottomLinks";
 
 const Logo = ({categoriesLoading}: any) => {
     return(
@@ -11,6 +12,9 @@ const Logo = ({categoriesLoading}: any) => {
                     opacity-0 drop-shadow-xl transition-opacity duration-2500 delay-1000 ease-in-out ${!categoriesLoading ? "opacity-100" : ""}`}>
             <span className="transition-all duration-500 
   hover:text-5xl sm:hover:text-6xl md:hover:text-7xl lg:hover:text-8xl xl:hover:text-9xl">GABRIELA <span className="text-yellow-400"><br/>POTENTAS</span></span>
+         <BottomLinks 
+            categoriesLoading={categoriesLoading}
+            />
         </div>
     )
 }

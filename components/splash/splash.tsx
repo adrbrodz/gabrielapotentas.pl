@@ -21,9 +21,7 @@ const Splash = ({categories, categoriesLoading, carouselLoading, splashImageLoad
             <Logo 
             categoriesLoading={carouselLoading}
             />
-            <BottomLinks 
-            categoriesLoading={categoriesLoading}
-            />
+           
       </div>
     )
 }

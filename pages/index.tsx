@@ -31,7 +31,7 @@ export default function Home() {
   }, []);
   
   return (
-    <div className="">
+    <div className="bg-black">
       <Splash
         categories={categories}
         categoriesLoading={categoriesLoading}
@@ -41,30 +41,37 @@ export default function Home() {
         randomCarouselImageIndex={randomCarouselImageIndex}
         setSplashImageLoaded={setSplashImageLoaded}
       />
-      <Sticky
-        categories={categories}
-        images={images}
-        selectedFolder={selectedFolder}
-        showPopup={showPopup}
-        setShowPopup={setShowPopup}
-        setSelectedFolder={setSelectedFolder}
-      />
       {
-        !foldersLoading
-        &&
-          <Categories
-          splashImageLoaded={splashImageLoaded}
-          categories={categories}
-          folders={folders}
-          categoriesCurrentIndex={categoriesCurrentIndex}
-          images={images}
-          setCategoriesCurrentIndex={setCategoriesCurrentIndex}
-          setSplashImageLoaded={setSplashImageLoaded}
-          setShowPopup={setShowPopup}
-          setSelectedFolder={setSelectedFolder}
-        />
+        splashImageLoaded &&
+        <div>
+
+              <Sticky
+              categories={categories}
+              images={images}
+              selectedFolder={selectedFolder}
+              showPopup={showPopup}
+              setShowPopup={setShowPopup}
+              setSelectedFolder={setSelectedFolder}
+            />
+            {
+              !foldersLoading
+              &&
+                <Categories
+                splashImageLoaded={splashImageLoaded}
+                categories={categories}
+                folders={folders}
+                categoriesCurrentIndex={categoriesCurrentIndex}
+                images={images}
+                setCategoriesCurrentIndex={setCategoriesCurrentIndex}
+                setSplashImageLoaded={setSplashImageLoaded}
+                setShowPopup={setShowPopup}
+                setSelectedFolder={setSelectedFolder}
+              />
+            }
+            <ContactMain showPopup={showPopup}/>
+            </div>
       }
-      <ContactMain showPopup={showPopup}/>
+
     </div>
   );
 }

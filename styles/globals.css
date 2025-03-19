@@ -14,7 +14,7 @@ body {
 }
 
 .splash {
-  @apply w-screen h-screen bg-black flex 
+  @apply w-screen h-full  bg-black flex 
 }
 
 .sticky-header {
