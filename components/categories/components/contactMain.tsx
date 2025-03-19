@@ -82,7 +82,7 @@ Skontaktuj się ze mną, a razem stworzymy coś pięknego!
                     </div>
                     <Link href={"https://adrbrodz.github.io"} target="_blank">
                     <div className="text-white text-right text-xs font-extralight italic right-10 absolute mt-10">
-                        by: Adrian Brodziński (adrbrodz@gmail.com)
+                        by: Adrian Brodziński
                         </div>
                     </Link>
               
