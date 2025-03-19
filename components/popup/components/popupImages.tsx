@@ -15,6 +15,7 @@ const PopupImages = ({images, selectedFolder}: any) => {
                         width={10000}
                         quality={100}
                         alt={image.id}
+                        priority
                         src={`https://lh3.googleusercontent.com/d/` + image.id}
                     />
                 )}
