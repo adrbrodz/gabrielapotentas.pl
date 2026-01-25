@@ -1,5 +1,4 @@
-import LeftArrow from "./leftArrow";
-import RightArrow from "./rightArrow";
+
 import SubcategoryTitle from "./subcategoryTitle";
 
 const Subcategory = ({montserrat, fadeProps, folders, category,
@@ -7,26 +6,14 @@ const Subcategory = ({montserrat, fadeProps, folders, category,
 }: any) => {
 
     return(
-        <div className={`${montserrat.className} subcategory`}>
+        <div className={`${montserrat.className} absolute flex space-x-4 bottom-9 right-9 subcategory`}>
             <SubcategoryTitle
                 fadeProps={fadeProps}
                 folders={folders}
                 category={category}
                 categoriesCurrentIndex={categoriesCurrentIndex}
             />
-            <LeftArrow 
-                category={category}
-                categoriesCurrentIndex={categoriesCurrentIndex}
-                fadeApi={fadeApi}
-                setCategoriesCurrentIndex={setCategoriesCurrentIndex}
-            />
-            <RightArrow 
-                category={category}
-                folders={folders}
-                categoriesCurrentIndex={categoriesCurrentIndex}
-                fadeApi={fadeApi} 
-                setCategoriesCurrentIndex={setCategoriesCurrentIndex}
-            />
+           
         </div>
     )
 }

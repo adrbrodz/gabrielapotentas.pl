@@ -1,31 +1,49 @@
 import Category from "./components/category";
 
-const Categories = ({categories, folders, categoriesCurrentIndex, images,
-    setCategoriesCurrentIndex, setSplashImageLoaded, setShowPopup,
-    setSelectedFolder, splashImageLoaded}: any) => {
+type CategoriesProps = {
+  categories: any[];
+  folders: any;
+  categoriesCurrentIndex: number;
+  images: any;
+  setCategoriesCurrentIndex: (index: number) => void;
+  setSplashImageLoaded: (value: boolean) => void;
+  setShowPopup: (value: boolean) => void;
+  setSelectedFolder: (folder: any) => void;
+  splashImageLoaded: boolean;
+};
 
-    return(
-        <div className="categories py-5 sm:py-10 md:py-10 lg:py-10 xl:py-10 2xl:py-10">
-            {
-                categories
-                    .map((category: any, index: number)=>
-                    <Category
-                    splashImageLoaded={splashImageLoaded}
-                        key={index}
-                        index={index}
-                        category={category} 
-                        folders={folders}
-                        categoriesCurrentIndex={categoriesCurrentIndex}
-                        images={images}
-                        setCategoriesCurrentIndex={setCategoriesCurrentIndex}
-                        setSplashImageLoaded={setSplashImageLoaded}
-                        setShowPopup={setShowPopup}
-                        setSelectedFolder={setSelectedFolder}
-                    />
-                )
-            }
-     </div>
-    )
-}
+const Categories = ({
+  categories,
+  folders,
+  categoriesCurrentIndex,
+  images,
+  setCategoriesCurrentIndex,
+  setSplashImageLoaded,
+  setShowPopup,
+  setSelectedFolder,
+  splashImageLoaded,
+}: CategoriesProps) => {
+  return (
+    <div className="w-full bg-black">
+      <div className="grid grid-cols-1 md:grid-cols-2">
+        {categories.map((category, index) => (
+          <Category
+            key={index}
+            index={index}
+            category={category}
+            folders={folders}
+            categoriesCurrentIndex={categoriesCurrentIndex}
+            images={images}
+            splashImageLoaded={splashImageLoaded}
+            setCategoriesCurrentIndex={setCategoriesCurrentIndex}
+            setSplashImageLoaded={setSplashImageLoaded}
+            setShowPopup={setShowPopup}
+            setSelectedFolder={setSelectedFolder}
+          />
+        ))}
+      </div>
+    </div>
+  );
+};
 
 export default Categories;

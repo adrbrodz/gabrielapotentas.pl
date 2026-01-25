@@ -13,7 +13,7 @@ const CarouselImage = ({carouselLoading, splashImageLoaded, carouselImages, rand
               priority
               alt="bg-image"
               className={getCarouselImageClass(splashImageLoaded)}
-              src={getCarouselImageSource(carouselImages, randomCarouselImageIndex)}
+              src="/images/header.jpg"
         
             />
           )

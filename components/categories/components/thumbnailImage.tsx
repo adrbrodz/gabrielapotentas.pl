@@ -1,8 +1,15 @@
 import getThumbnailImageSource from "@/components/functions/getThumbnailImageSource";
 import Image from "next/image";
 import { useState } from "react";
+import Subcategory from './subcategory';
+import { Poppins } from 'next/font/google';
+const montserrat = Poppins({ weight: ['200','400'], subsets: ['latin'] })
+import LeftArrow from "./leftArrow";
+import RightArrow from "./rightArrow";
+import CategoryHeader from "./categoryHeader";
 
-const ThumbnailImage = ({ category, folders, categoriesCurrentIndex, images,
+
+const ThumbnailImage = ({ fadeProps, fadeApi, setCategoriesCurrentIndex, category, folders, categoriesCurrentIndex, images,
     setSplashImageLoaded, setShowPopup, setSelectedFolder }: any) => {
 
     const [loaded, setLoaded] = useState(false);
@@ -12,17 +19,20 @@ const ThumbnailImage = ({ category, folders, categoriesCurrentIndex, images,
         folders.filter((folder: any) =>
             folder.parentFolderId == category.id)
         [categoriesCurrentIndex[category.id]];
-
+    
     return (
-        <div className="relative sm:min-w-[24rem] md:min-w-[24rem] lg:min-w-[24rem] 2xl:min-w-[24rem] 
-        xl:min-w-[24rem] w-full h-full flex items-center justify-center bg-gray-300">
+        <div className="   flex ">
             {/* Loading Spinner (Visible Until Image Loads) */}
             {!loaded && (
-                <div className="absolute inset-0 flex items-center justify-center bg-gray-300">
+                <div className=" inset-0 flex items-center justify-center bg-gray-300">
                     <div className="animate-spin rounded-full h-10 w-10 border-4 border-gray-500 border-t-transparent"></div>
                 </div>
             )}
-
+<CategoryHeader
+                    fadeProps={fadeProps}
+                    montserrat={montserrat}
+                    category={category}
+                />
             {/* Image (Fades in when loaded) */}
 
             <Image
@@ -41,16 +51,47 @@ const ThumbnailImage = ({ category, folders, categoriesCurrentIndex, images,
                     setLoaded(true);
                 }}
                 onClick={() => {
-                    setShowPopup(true);
-                    setSelectedFolder(currentFolderId);
                     const element = document.getElementById(category.id);
                     if (element) {
                       element.scrollIntoView({ behavior: "smooth", block: "start" });
                       // Adjust the scroll position to move it a bit higher
           
                     }
+                    setShowPopup(true);
+                    setSelectedFolder(currentFolderId);
+                    
                 }}
             />
+            <div className="cursor-pointer">
+             <LeftArrow 
+                category={category}
+                categoriesCurrentIndex={categoriesCurrentIndex}
+                fadeApi={fadeApi}
+                setCategoriesCurrentIndex={setCategoriesCurrentIndex}
+            />
+            </div>
+            <div className="cursor-pointer">
+<RightArrow 
+                category={category}
+                folders={folders}
+                categoriesCurrentIndex={categoriesCurrentIndex}
+                fadeApi={fadeApi} 
+                setCategoriesCurrentIndex={setCategoriesCurrentIndex}
+            />
+
+            </div>
+            
+             <Subcategory
+                    montserrat={montserrat}
+                    fadeProps={fadeProps}
+                    folders={folders}
+                    category={category}
+                    categoriesCurrentIndex={categoriesCurrentIndex}
+                    fadeApi={fadeApi}
+                    setCategoriesCurrentIndex={setCategoriesCurrentIndex}
+                    setShowPopup={setShowPopup}
+                />
+                
         </div>
     );
 }

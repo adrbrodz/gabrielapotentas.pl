@@ -14,7 +14,7 @@ body {
 }
 
 .splash {
-  @apply w-screen h-screen  bg-black flex 
+  @apply h-full w-full   bg-black flex 
 }
 
 .sticky-header {
@@ -22,41 +22,32 @@ body {
   bg-black sticky
 }
 
-.categories {
-  @apply h-full bg-[#D4D9DB] object-cover flex-row
-}
+
 
 .category-content {
-  @apply flex-row mx-auto h-[37.5rem] w-[20rem] 
-  xl:h-[56.5rem] sm:h-[56.5rem] lg:h-[56.5rem] md:h-[56.5rem] 2xl:h-[56.5rem]
-  xl:w-[40rem] sm:w-[40rem] lg:w-[40rem] md:w-[40rem] 2xl:w-[40rem] 
-  relative
+  @apply flex-row mx-auto w-full 
+ 
 }
 
 .category-header {
-  @apply text-white text-2xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl
-  font-bold uppercase text-center py-7 drop-shadow-lg bg-clip-text
-  sm:py-10 md:py-10 lg:py-10 xl:py-10
+  @apply text-white text-3xl font-light
+  uppercase text-center top-10 right-15 drop-shadow-lg bg-clip-text absolute
 }
 
-.thumbnail-div {
-  @apply flex
-  border-white border-5 relative  drop-shadow-lg transition-transform 
-  duration-300 hover:scale-105
-}
+
 
 .thumbnail-image {
   @apply w-full h-full object-cover cursor-pointer
 }
 
 .subcategory {
-  @apply text-white sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl
-  font-bold uppercase mt-8 text-lg text-center relative drop-shadow-lg
-  sm:mt-11 md:mt-11 lg:mt-11 xl:mt-11
+  @apply text-white text-3xl font-light
+   uppercase text-center  drop-shadow-lg bottom-10 right-15 
+  
 }
 
 .subcategory-description {
-  @apply text-white text-lg
+  @apply text-white 
   mt-4 text-center relative drop-shadow-lg w-[23rem] mx-auto
 }
 
