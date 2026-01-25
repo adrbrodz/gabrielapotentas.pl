@@ -1,10 +1,12 @@
-import { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import Splash from "@/components/splash/splash";
 import Sticky from "@/components/sticky/sticky";
+import Popup from "@/components/popup/popup";
 import Categories from "@/components/categories/categories";
 import fetchCarouselImages from "@/components/functions/fetchCarouselImages";
 import getCategories from "@/components/functions/getCategories";
 import ContactMain from "@/components/categories/components/contactMain";
+import Cennik from "./cennik";
 
 export default function Home() {
   const [carouselImages, setCarouselImages] = useState<any>([]);
@@ -34,19 +36,10 @@ export default function Home() {
   return (
     <div className="bg-black">
       <Splash
-        categories={categories}
-        categoriesLoading={categoriesLoading}
-        carouselLoading={carouselLoading}
-        splashImageLoaded={splashImageLoaded}
-        carouselImages={carouselImages}
-        randomCarouselImageIndex={randomCarouselImageIndex}
-        setSplashImageLoaded={setSplashImageLoaded}
+      categories={categories} categoriesLoading={categoriesLoading} carouselLoading={carouselLoading} splashImageLoaded={splashImageLoaded} carouselImages={carouselImages}
+                randomCarouselImageIndex={randomCarouselImageIndex} setSplashImageLoaded={setSplashImageLoaded}
       />
-      {
-        fetchFinished &&
-        <div>
-
-              <Sticky
+        <Sticky
               categories={categories}
               images={images}
               selectedFolder={selectedFolder}
@@ -54,6 +47,12 @@ export default function Home() {
               setShowPopup={setShowPopup}
               setSelectedFolder={setSelectedFolder}
             />
+      <ContactMain showPopup={showPopup}/>
+      {
+        fetchFinished &&
+        <div className="bg-black" id="gallery">
+
+            
             {
               !foldersLoading
               &&
@@ -69,10 +68,11 @@ export default function Home() {
                 setSelectedFolder={setSelectedFolder}
               />
             }
-            <ContactMain showPopup={showPopup}/>
+            
             </div>
       }
-
+    <Cennik />
+    
     </div>
   );
 }

@@ -14,9 +14,9 @@ setSelectedFolder}: any) => {
         images={images}
         setSelectedFolder={setSelectedFolder}
       />
-      {
+      {/*
         <StickyHeader categories={categories}/>
-      }
+      */}
     </div>
   )
 }

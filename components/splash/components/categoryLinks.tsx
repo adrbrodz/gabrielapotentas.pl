@@ -3,8 +3,8 @@ import replacePolishSigns from "../../functions/replacePolishSigns"
 const CategoryLinks = ({categories, categoriesLoading}: any) => {
     return(
         <div 
-        style={{ fontFamily: '"Varcon", sans-serif' }}
-        className={`text-white absolute p-10 
+        style={{ fontFamily: '"Poppins", sans-serif' }}
+        className={`text-white absolute p-10 font-light
           sm:p-14 md:p-14 lg:p-14 xl:p-14 2xl:p-14 
           z-1
         text-xs sm:text-md md:text-2xl lg:text-3xl xl:text-4xl flex w-full

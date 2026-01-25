@@ -6,11 +6,12 @@ import Logo from "./components/logo"
 const Splash = ({categories, categoriesLoading, carouselLoading, splashImageLoaded, carouselImages,
                 randomCarouselImageIndex, setSplashImageLoaded}: any) => {
     return(
-        <div className="splash">
-            <CategoryLinks 
+        <div className="h-screen w-screen">
+<div className="splash">
+            {/* <CategoryLinks 
             categories={categories} 
             categoriesLoading={categoriesLoading}
-            />
+            /> */}
             <CarouselImage 
             carouselLoading={carouselLoading}
             splashImageLoaded={splashImageLoaded}
@@ -23,6 +24,8 @@ const Splash = ({categories, categoriesLoading, carouselLoading, splashImageLoad
             />
            
       </div>
+        </div>
+        
     )
 }
 

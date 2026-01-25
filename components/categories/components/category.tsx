@@ -15,16 +15,14 @@ const Category = ({ index, category, folders, categoriesCurrentIndex,
         { opacity: 1, config: { tension: 200, friction: 20 } } ));
     
     return(
-        <div className="flex px-10 py-5 sm:py-10 md:py-10 lg:py-10 xl:py-10 2xl:py-10" id={category.id}>
+        <div className="flex " id={category.id}>
             <div className="category-content">
-                <CategoryBackground index={index} />
-                <CategoryHeader
-                    fadeProps={fadeProps}
-                    montserrat={montserrat}
-                    category={category}
-                />
+               
+               
                 <Thumbnail
                 splashImageLoaded={splashImageLoaded}
+                fadeApi={fadeApi}
+                    setCategoriesCurrentIndex={setCategoriesCurrentIndex}
                     fadeProps={fadeProps} 
                     category={category} 
                     folders={folders} 
@@ -34,16 +32,7 @@ const Category = ({ index, category, folders, categoriesCurrentIndex,
                     setShowPopup={setShowPopup}
                     setSelectedFolder={setSelectedFolder}
                 />
-                <Subcategory
-                    montserrat={montserrat}
-                    fadeProps={fadeProps}
-                    folders={folders}
-                    category={category}
-                    categoriesCurrentIndex={categoriesCurrentIndex}
-                    fadeApi={fadeApi}
-                    setCategoriesCurrentIndex={setCategoriesCurrentIndex}
-                    setShowPopup={setShowPopup}
-                />
+               
                 {
                     //<SubcategoryDescription
                     //montserrat={montserrat}

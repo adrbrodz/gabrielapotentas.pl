@@ -3,7 +3,7 @@
 import { google } from 'googleapis';
 
 export default async function handler(req, res) {
-  const { folderId } = req.query; // Pobieramy folderId z zapytania (możesz ustawić domyślnie) test
+  const { folderId } = req.query; // Pobieramy folderId z zapytania (możesz ustawić domyślnie)
   
   if (!folderId) {
     return res.status(400).json({ error: 'Brak folderId w zapytaniu' });
