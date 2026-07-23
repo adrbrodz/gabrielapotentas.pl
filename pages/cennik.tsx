@@ -3,7 +3,7 @@ import Link from "next/link";
 const packages = [
   {
     title: "Pakiet CASUAL",
-    price: "350 zł",
+    price: "400 zł",
     description: [
       "5 profesjonalnie obrobionych zdjęć",
       "1 stylizacja",
@@ -18,7 +18,7 @@ const packages = [
   },
   {
     title: "Pakiet PREMIUM",
-    price: "400 zł",
+    price: "450 zł",
     description: [
       "10 profesjonalnie obrobionych zdjęć",
       "1–2 stylizacje",
@@ -34,7 +34,7 @@ const packages = [
   },
   {
     title: "Pakiet EXTRA",
-    price: "450 zł",
+    price: "500 zł",
     description: [
       "15 profesjonalnie obrobionych zdjęć",
       "2 lub więcej stylizacji",
@@ -135,7 +135,7 @@ const Cennik = () => {
           </div>
           <div>
             <strong>Jak szybko otrzymam gotowe zdjęcia?</strong>
-            <p>Do 14 dni od sesji, zawsze staram się przekazać je jak najszybciej przy zachowaniu jakości.</p>
+            <p>Do 30 dni od sesji, zawsze staram się przekazać je jak najszybciej przy zachowaniu jakości.</p>
           </div>
           <div>
             <strong>Czy robisz tylko zdjęcia w jednym studiu?</strong>
